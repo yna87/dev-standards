@@ -1,0 +1,371 @@
+{
+  "source": "Icon-package_01302026.31b40d126ed27079b708594940ad577a86150582",
+  "icons": {
+    "lambda": {
+      "label": "Lambda",
+      "file": "Arch_AWS-Lambda_48.svg"
+    },
+    "ec2": {
+      "label": "EC2",
+      "file": "Arch_Amazon-EC2_48.svg"
+    },
+    "ecs": {
+      "label": "ECS",
+      "file": "Arch_Amazon-Elastic-Container-Service_48.svg"
+    },
+    "fargate": {
+      "label": "Fargate",
+      "file": "Arch_AWS-Fargate_48.svg"
+    },
+    "ecr": {
+      "label": "ECR",
+      "file": "Arch_Amazon-Elastic-Container-Registry_48.svg"
+    },
+    "eks": {
+      "label": "EKS",
+      "file": "Arch_Amazon-Elastic-Kubernetes-Service_48.svg"
+    },
+    "app-runner": {
+      "label": "App Runner",
+      "file": "Arch_AWS-App-Runner_48.svg"
+    },
+    "batch": {
+      "label": "Batch",
+      "file": "Arch_AWS-Batch_48.svg"
+    },
+    "rds": {
+      "label": "RDS",
+      "file": "Arch_Amazon-RDS_48.svg"
+    },
+    "aurora": {
+      "label": "Aurora",
+      "file": "Arch_Amazon-Aurora_48.svg"
+    },
+    "dynamodb": {
+      "label": "DynamoDB",
+      "file": "Arch_Amazon-DynamoDB_48.svg"
+    },
+    "elasticache": {
+      "label": "ElastiCache",
+      "file": "Arch_Amazon-ElastiCache_48.svg"
+    },
+    "s3": {
+      "label": "S3",
+      "file": "Arch_Amazon-Simple-Storage-Service_48.svg"
+    },
+    "efs": {
+      "label": "EFS",
+      "file": "Arch_Amazon-EFS_48.svg"
+    },
+    "backup": {
+      "label": "Backup",
+      "file": "Arch_AWS-Backup_48.svg"
+    },
+    "vpc": {
+      "label": "VPC",
+      "file": "Arch_Amazon-Virtual-Private-Cloud_48.svg"
+    },
+    "cloudfront": {
+      "label": "CloudFront",
+      "file": "Arch_Amazon-CloudFront_48.svg"
+    },
+    "api-gateway": {
+      "label": "API Gateway",
+      "file": "Arch_Amazon-API-Gateway_48.svg"
+    },
+    "elb": {
+      "label": "Elastic Load Balancing",
+      "file": "Arch_Elastic-Load-Balancing_48.svg"
+    },
+    "route53": {
+      "label": "Route 53",
+      "file": "Arch_Amazon-Route-53_48.svg"
+    },
+    "transit-gateway": {
+      "label": "Transit Gateway",
+      "file": "Arch_AWS-Transit-Gateway_48.svg"
+    },
+    "direct-connect": {
+      "label": "Direct Connect",
+      "file": "Arch_AWS-Direct-Connect_48.svg"
+    },
+    "eventbridge": {
+      "label": "EventBridge",
+      "file": "Arch_Amazon-EventBridge_48.svg"
+    },
+    "sqs": {
+      "label": "SQS",
+      "file": "Arch_Amazon-Simple-Queue-Service_48.svg"
+    },
+    "sns": {
+      "label": "SNS",
+      "file": "Arch_Amazon-Simple-Notification-Service_48.svg"
+    },
+    "step-functions": {
+      "label": "Step Functions",
+      "file": "Arch_AWS-Step-Functions_48.svg"
+    },
+    "ses": {
+      "label": "SES",
+      "file": "Arch_Amazon-Simple-Email-Service_48.svg"
+    },
+    "appsync": {
+      "label": "AppSync",
+      "file": "Arch_AWS-AppSync_48.svg"
+    },
+    "kinesis-data-streams": {
+      "label": "Kinesis Data Streams",
+      "file": "Arch_Amazon-Kinesis-Data-Streams_48.svg"
+    },
+    "firehose": {
+      "label": "Data Firehose",
+      "file": "Arch_Amazon-Data-Firehose_48.svg"
+    },
+    "athena": {
+      "label": "Athena",
+      "file": "Arch_Amazon-Athena_48.svg"
+    },
+    "glue": {
+      "label": "Glue",
+      "file": "Arch_AWS-Glue_48.svg"
+    },
+    "opensearch": {
+      "label": "OpenSearch Service",
+      "file": "Arch_Amazon-OpenSearch-Service_48.svg"
+    },
+    "cloudwatch": {
+      "label": "CloudWatch",
+      "file": "Arch_Amazon-CloudWatch_48.svg"
+    },
+    "cloudtrail": {
+      "label": "CloudTrail",
+      "file": "Arch_AWS-CloudTrail_48.svg"
+    },
+    "config": {
+      "label": "Config",
+      "file": "Arch_AWS-Config_48.svg"
+    },
+    "systems-manager": {
+      "label": "Systems Manager",
+      "file": "Arch_AWS-Systems-Manager_48.svg"
+    },
+    "cloudformation": {
+      "label": "CloudFormation",
+      "file": "Arch_AWS-CloudFormation_48.svg"
+    },
+    "chatbot": {
+      "label": "Chatbot (Amazon Q Developer in chat apps)",
+      "file": "Arch_AWS-Chatbot_48.svg"
+    },
+    "organizations": {
+      "label": "Organizations",
+      "file": "Arch_AWS-Organizations_48.svg"
+    },
+    "iam": {
+      "label": "IAM",
+      "file": "Arch_AWS-Identity-and-Access-Management_48.svg"
+    },
+    "secrets-manager": {
+      "label": "Secrets Manager",
+      "file": "Arch_AWS-Secrets-Manager_48.svg"
+    },
+    "kms": {
+      "label": "KMS",
+      "file": "Arch_AWS-Key-Management-Service_48.svg"
+    },
+    "cognito": {
+      "label": "Cognito",
+      "file": "Arch_Amazon-Cognito_48.svg"
+    },
+    "acm": {
+      "label": "Certificate Manager",
+      "file": "Arch_AWS-Certificate-Manager_48.svg"
+    },
+    "waf": {
+      "label": "WAF",
+      "file": "Arch_AWS-WAF_48.svg"
+    },
+    "shield": {
+      "label": "Shield",
+      "file": "Arch_AWS-Shield_48.svg"
+    },
+    "guardduty": {
+      "label": "GuardDuty",
+      "file": "Arch_Amazon-GuardDuty_48.svg"
+    },
+    "security-hub": {
+      "label": "Security Hub",
+      "file": "Arch_AWS-Security-Hub_48.svg"
+    },
+    "inspector": {
+      "label": "Inspector",
+      "file": "Arch_Amazon-Inspector_48.svg"
+    },
+    "codebuild": {
+      "label": "CodeBuild",
+      "file": "Arch_AWS-CodeBuild_48.svg"
+    },
+    "codepipeline": {
+      "label": "CodePipeline",
+      "file": "Arch_AWS-CodePipeline_48.svg"
+    },
+    "bedrock": {
+      "label": "Bedrock",
+      "file": "Arch_Amazon-Bedrock_48.svg"
+    },
+    "sagemaker": {
+      "label": "SageMaker",
+      "file": "Arch_Amazon-SageMaker_48.svg"
+    },
+    "amazon-q": {
+      "label": "Amazon Q",
+      "file": "Arch_Amazon-Q_48.svg"
+    },
+    "lambda-function": {
+      "label": "Lambda Function",
+      "file": "Res_AWS-Lambda_Lambda-Function_48.svg"
+    },
+    "ec2-instance": {
+      "label": "EC2 Instance",
+      "file": "Res_Amazon-EC2_Instance_48.svg"
+    },
+    "ecs-task": {
+      "label": "ECS Task",
+      "file": "Res_Amazon-Elastic-Container-Service_Task_48.svg"
+    },
+    "ecs-service": {
+      "label": "ECS Service",
+      "file": "Res_Amazon-Elastic-Container-Service_Service_48.svg"
+    },
+    "ecr-image": {
+      "label": "ECR Image",
+      "file": "Res_Amazon-Elastic-Container-Registry_Image_48.svg"
+    },
+    "rds-multi-az": {
+      "label": "RDS Multi-AZ",
+      "file": "Res_Amazon-RDS_Multi-AZ_48.svg"
+    },
+    "aurora-postgresql": {
+      "label": "Aurora PostgreSQL Instance",
+      "file": "Res_Amazon-Aurora-PostgreSQL-Instance_48.svg"
+    },
+    "s3-bucket": {
+      "label": "S3 Bucket",
+      "file": "Res_Amazon-Simple-Storage-Service_Bucket_48.svg"
+    },
+    "alb": {
+      "label": "Application Load Balancer",
+      "file": "Res_Elastic-Load-Balancing_Application-Load-Balancer_48.svg"
+    },
+    "internet-gateway": {
+      "label": "Internet Gateway",
+      "file": "Res_Amazon-VPC_Internet-Gateway_48.svg"
+    },
+    "nat-gateway": {
+      "label": "NAT Gateway",
+      "file": "Res_Amazon-VPC_NAT-Gateway_48.svg"
+    },
+    "vpc-endpoints": {
+      "label": "VPC Endpoints",
+      "file": "Res_Amazon-VPC_Endpoints_48.svg"
+    },
+    "vpc-flow-logs": {
+      "label": "VPC Flow Logs",
+      "file": "Res_Amazon-VPC_Flow-Logs_48.svg"
+    },
+    "eventbridge-rule": {
+      "label": "EventBridge Rule",
+      "file": "Res_Amazon-EventBridge_Rule_48.svg"
+    },
+    "eventbridge-scheduler": {
+      "label": "EventBridge Scheduler",
+      "file": "Res_Amazon-EventBridge_Scheduler_48.svg"
+    },
+    "eventbridge-pipes": {
+      "label": "EventBridge Pipes",
+      "file": "Res_Amazon-EventBridge_Pipes_48.svg"
+    },
+    "sqs-queue": {
+      "label": "SQS Queue",
+      "file": "Res_Amazon-Simple-Queue-Service_Queue_48.svg"
+    },
+    "sns-topic": {
+      "label": "SNS Topic",
+      "file": "Res_Amazon-Simple-Notification-Service_Topic_48.svg"
+    },
+    "cloudwatch-alarm": {
+      "label": "CloudWatch Alarm",
+      "file": "Res_Amazon-CloudWatch_Alarm_48.svg"
+    },
+    "cloudwatch-logs": {
+      "label": "CloudWatch Logs",
+      "file": "Res_Amazon-CloudWatch_Logs_48.svg"
+    },
+    "parameter-store": {
+      "label": "Parameter Store",
+      "file": "Res_AWS-Systems-Manager_Parameter-Store_48.svg"
+    },
+    "iam-role": {
+      "label": "IAM Role",
+      "file": "Res_AWS-Identity-Access-Management_Role_48.svg"
+    },
+    "user": {
+      "label": "User",
+      "light": "Res_User_48_Light.svg",
+      "dark": "Res_User_48_Dark.svg"
+    },
+    "users": {
+      "label": "Users",
+      "light": "Res_Users_48_Light.svg",
+      "dark": "Res_Users_48_Dark.svg"
+    },
+    "client": {
+      "label": "Client",
+      "light": "Res_Client_48_Light.svg",
+      "dark": "Res_Client_48_Dark.svg"
+    },
+    "mobile-client": {
+      "label": "Mobile client",
+      "light": "Res_Mobile-client_48_Light.svg",
+      "dark": "Res_Mobile-client_48_Dark.svg"
+    },
+    "internet": {
+      "label": "Internet",
+      "light": "Res_Internet_48_Light.svg",
+      "dark": "Res_Internet_48_Dark.svg"
+    },
+    "group-aws-cloud": {
+      "label": "AWS Cloud",
+      "light": "AWS-Cloud-logo_32.svg",
+      "dark": "AWS-Cloud-logo_32_Dark.svg"
+    },
+    "group-region": {
+      "label": "Region",
+      "file": "Region_32.svg"
+    },
+    "group-vpc": {
+      "label": "VPC",
+      "file": "Virtual-private-cloud-VPC_32.svg"
+    },
+    "group-public-subnet": {
+      "label": "Public subnet",
+      "file": "Public-subnet_32.svg"
+    },
+    "group-private-subnet": {
+      "label": "Private subnet",
+      "file": "Private-subnet_32.svg"
+    },
+    "group-account": {
+      "label": "AWS Account",
+      "file": "AWS-Account_32.svg"
+    },
+    "group-asg": {
+      "label": "Auto Scaling group",
+      "file": "Auto-Scaling-group_32.svg"
+    },
+    "group-corporate-dc": {
+      "label": "Corporate data center",
+      "file": "Corporate-data-center_32.svg"
+    }
+  }
+}

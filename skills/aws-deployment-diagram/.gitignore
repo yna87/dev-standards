@@ -1,0 +1,3 @@
+# AWS Architecture Icons は再配布が認められていないため、リポジトリに含めない（setup_icons.py で各自取り込む）
+icons/
+__pycache__/
